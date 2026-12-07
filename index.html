@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="프론트엔드 개발자 김하늘의 샘플 포트폴리오입니다. 대표 프로젝트와 사용 기술을 소개합니다.">
+    <meta name="theme-color" content="#f9f9fc">
+    <title>김하늘 · 프론트엔드 개발자 포트폴리오</title>
+    <link rel="stylesheet" href="./styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">본문 바로가기</a>
+
+    <header class="site-header" id="top" tabindex="-1">
+      <div class="wrap header-inner">
+        <a class="wordmark" href="#main"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span> 김하늘<span class="sample-label">샘플</span></a>
+        <nav aria-label="주 메뉴">
+          <ul class="nav-list">
+            <li><a href="#about">소개</a></li>
+            <li><a href="#projects">프로젝트</a></li>
+            <li><a href="#skills">기술</a></li>
+            <li><a href="#contact">연락처</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="about" aria-labelledby="hero-title">
+        <div class="wrap hero-inner">
+          <!-- 공개 전 이름, 지원 직무, 소개를 실제 정보로 교체하세요. -->
+          <div class="hero-copy">
+            <p class="eyebrow"><span class="role-dot" aria-hidden="true"></span> 프론트엔드 개발자 · 김하늘</p>
+            <h1 id="hero-title">복잡한 흐름을<br><span>쉬운 화면</span>으로.</h1>
+            <p class="hero-description">사용자가 다음에 무엇을 해야 할지 쉽게 알 수 있는 화면을 만듭니다. 팀의 업무 도구부터 일상의 금융 서비스까지, 정보가 많은 화면을 다뤄 왔습니다.</p>
+            <a class="button" href="#projects">대표 프로젝트 보기 <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="art-orbit orbit-outer"></div>
+            <div class="art-orbit orbit-inner"></div>
+            <div class="art-tile tile-back"></div>
+            <div class="art-tile tile-middle"></div>
+            <div class="art-tile tile-front"><span>&lt;/&gt;</span></div>
+            <span class="art-spark spark-top">✦</span>
+            <span class="art-spark spark-bottom">✦</span>
+            <span class="art-point point-top"></span>
+            <span class="art-point point-bottom"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="projects section" id="projects" aria-labelledby="projects-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <h2 id="projects-title">대표 프로젝트</h2>
+            <p>사용자가 겪는 문제를 발견하고 화면으로 해결한 예시입니다.</p>
+          </div>
+
+          <!-- 공개 전 각 프로젝트의 설명과 기술을 교체하고, 실제 URL이 있을 때 링크를 추가하세요. -->
+          <div class="project-grid">
+            <article class="project">
+              <div class="project-visual board-visual" aria-hidden="true">
+                <div class="mock-window board-window">
+                  <div class="mock-top"><i></i><i></i><i></i></div>
+                  <div class="mock-board">
+                    <div class="mock-sidebar"><i></i><i></i><i></i><i></i></div>
+                    <div class="mock-lanes">
+                      <div class="mock-lane"><i></i><b></b><b></b><b></b></div>
+                      <div class="mock-lane"><i></i><b></b><b></b></div>
+                      <div class="mock-lane"><i></i><b></b><b></b></div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>팀 업무 보드</h3>
+                <p>팀원이 업무 상태와 담당자를 한눈에 확인하는 칸반 보드입니다.</p>
+                <dl>
+                  <div><dt>문제</dt><dd>업무가 채팅과 문서에 흩어져 진행 상태를 확인하기 어려웠습니다.</dd></div>
+                  <div><dt>기여</dt><dd>프론트엔드를 맡아 상태별 보드, 담당자 필터, 키보드로 조작할 수 있는 상태 변경 메뉴를 구현했습니다.</dd></div>
+                  <div><dt>결과</dt><dd>보드에서 내 업무를 찾고 상세 화면으로 이동하지 않고 상태를 바꿀 수 있습니다.</dd></div>
+                </dl>
+                <ul class="tags" aria-label="사용 기술"><li>React</li><li>TypeScript</li><li>CSS Grid</li></ul>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-visual spending-visual" aria-hidden="true">
+                <div class="mock-window spending-window">
+                  <div class="mock-top"><i></i><i></i><i></i></div>
+                  <div class="mock-spending">
+                    <div class="mock-chart">
+                      <i></i>
+                      <div class="mock-bars"><b></b><b></b><b></b><b></b><b></b><b></b><b></b></div>
+                    </div>
+                    <div class="mock-summary"><div></div><i></i><i></i><i></i></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>월간 소비 리포트</h3>
+                <p>거래 내역을 월별·카테고리별로 살펴볼 수 있는 지출 대시보드입니다.</p>
+                <dl>
+                  <div><dt>문제</dt><dd>거래 목록만으로는 어느 항목의 지출이 늘었는지 파악하기 어려웠습니다.</dd></div>
+                  <div><dt>기여</dt><dd>데이터 집계와 화면 구현을 맡아 월별 비교 차트, 항목별 필터, 조회 결과가 비었을 때의 안내를 만들었습니다.</dd></div>
+                  <div><dt>결과</dt><dd>월별 변화를 비교하고 해당 카테고리의 거래 내역을 같은 화면에서 확인할 수 있습니다.</dd></div>
+                </dl>
+                <ul class="tags" aria-label="사용 기술"><li>TypeScript</li><li>Chart.js</li><li>CSS</li></ul>
+              </div>
+            </article>
+
+            <article class="project">
+              <div class="project-visual booking-visual" aria-hidden="true">
+                <div class="mock-window booking-window">
+                  <div class="mock-top"><i></i><i></i><i></i></div>
+                  <div class="mock-booking">
+                    <div class="mock-calendar"><i></i><div></div></div>
+                    <div class="mock-times"><i></i><b></b><b></b><b></b><b></b></div>
+                  </div>
+                </div>
+              </div>
+              <div class="project-body">
+                <h3>스터디룸 예약</h3>
+                <p>예약할 수 있는 날짜와 시간대를 한 화면에서 선택하는 서비스입니다.</p>
+                <dl>
+                  <div><dt>문제</dt><dd>예약 가능 여부를 날짜와 시간마다 따로 확인해야 했습니다.</dd></div>
+                  <div><dt>기여</dt><dd>예약 화면을 설계하고 날짜별 시간대 선택, 입력값 검증, 신청 내용 확인 화면을 구현했습니다.</dd></div>
+                  <div><dt>결과</dt><dd>마감된 시간대를 고르지 않고, 신청하기 전에 날짜와 시간을 다시 확인할 수 있습니다.</dd></div>
+                </dl>
+                <ul class="tags" aria-label="사용 기술"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section skills" id="skills" aria-labelledby="skills-title">
+        <div class="wrap">
+          <div class="section-heading">
+            <h2 id="skills-title">사용 기술</h2>
+          </div>
+          <dl class="skill-list">
+            <div><dt>인터페이스</dt><dd>HTML, CSS, CSS Grid, React</dd></div>
+            <div><dt>동작과 데이터</dt><dd>JavaScript, TypeScript</dd></div>
+            <div><dt>데이터 시각화</dt><dd>Chart.js</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section contact" id="contact" aria-labelledby="contact-title">
+        <div class="wrap contact-inner">
+          <div class="section-heading">
+            <h2 id="contact-title">연락처</h2>
+          </div>
+          <!-- 공개 전 이 목록을 실제 GitHub 프로필 링크와 mailto 링크로 교체하세요. -->
+          <dl class="contact-list">
+            <div><dt>GitHub</dt><dd>프로필 링크 준비 중</dd></div>
+            <div><dt>이메일</dt><dd>이메일 주소 준비 중</dd></div>
+          </dl>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <p>김하늘 · 개발자 포트폴리오 샘플</p>
+        <a href="#top">맨 위로 <span aria-hidden="true">↑</span></a>
+      </div>
+    </footer>
+  </body>
+</html>
